@@ -1,0 +1,525 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+/* NAVIGATION BAR  */
+.nav-bar{
+    height: 52.8px;
+    width: 100vw;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    padding-right: 11%;
+    padding-left: 11%;
+    position: fixed;
+    overflow: hidden;
+    color: #00000099;
+    z-index: 2;
+}
+
+
+.logo{ 
+     /*LINKEDIN LOGO */    
+    width: 34.17px;
+    height: 34.17px;
+    background-image: url("./images/linkedin.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+.search-bar{
+    /* TOP SEARCH BAR  */
+    width: 280px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    background-color: #EDF3F8;
+    border-radius: 50px;
+}
+.search-bar input{
+    background-color: #EDF3F8;
+    border: none;
+    padding: 6px 8px;
+}
+.search-bar i{
+    background-color: #EDF3F8;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-logo{
+    /* MAGNIFYING LENS */
+    width: 50px;
+    color: black;
+}
+.home{
+    margin-left: 120px;
+}
+
+.circle {
+    /* NAVIGATION BAR PROFILE IMAGE  */
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: thin black;
+    background-image: url("./images/profileimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.nav-bar > div{
+    text-align: center;
+    background-color: #ffffff;
+    margin-right: 25px;
+}
+.nav-bar > div > p{
+    background-color: #ffffff;
+}
+.business {
+    border-left: thin solid rgb(201, 193, 193);
+    height: 48px;
+    padding: 10px 20px;
+}
+.dot , .dot p , .dot p i {
+    background-color: #ffffff;
+}
+.me p , .me i {
+    background-color: #ffffff;
+}
+.premium {
+    width: 108px;
+}
+.premium a {
+    background-color: #ffffff;
+    color: #915907;
+}
+.nav-bar div {
+    scale: 1.14;
+}
+.nav-bar :hover {
+    color: black;
+    font-style: bold;
+}
+
+
+/* BODY SECTION  */
+.section {
+    padding-top: 80px;
+    padding-right: 11%;
+    padding-left: 11%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #F4F2EE;
+}
+
+
+.left-section {
+    /* LEFT SECTION  */
+    width: 225px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #F4F2EE;
+}
+.middle-section {
+    /* MIDDLE SECTION  */
+    width: 555px;
+    border-radius: 10px;
+    background-color: #F4F2EE;
+}
+.right-section {
+    /* RIGHT SECTION  */
+    width: 300px;
+    border-radius: 10px;
+    background-color: #F4F2EE;
+}
+.border {
+    /* JUST FOR GIVING BORDERS IN SECTIONS  */
+    border: thin solid rgb(205, 199, 199);
+    border-radius: 10px;
+}
+
+/* MIDDLE SECTION STYLE STARTS */
+.post-share-box1 {
+    height: 56px;
+    display: flex;
+    justify-content: space-around;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: #ffffff;
+    align-items: center;
+    padding-top: 10px;
+}
+.share-profile-pic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-image: url("./images/profileimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+ .post-search-box input {
+    width: 467px;
+    height: 48px;
+    border-radius: 50px;
+    padding: 10px 10px;
+    border: thin grey solid;
+    color: #000000BF;
+    font-weight: 700;
+}
+
+.post-share-box2 {
+    height: 52px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    color: #000000BF;
+    font: 12px;
+}
+.post-share-box2 div :hover {
+    background-color: grey;
+}
+
+.post1{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.post1-box1 {
+    height: 68px;
+    padding: 10px;
+    display: flex;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.post1-profile-pic {
+    height: 48px;
+    width: 48px;
+    background-image: url('./images/post1profile.jpeg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.post2-profile-pic {
+    height: 48px;
+    width: 48px;
+    background-image: url('./images/myntra_logo.jpeg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.post1-profile-details {
+    height: 56px;
+    padding-left: 10px;
+}
+.post1-box2 {
+    height: 64px;
+    padding: 15px 10px 0px 10px;
+}
+.post1-pic {
+    height: 555px;
+    background-image: url("./images/post1.jpeg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.post2-pic {
+    height: 555px;
+    background-image: url("./images/post2.jpeg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.post-like{
+    height: 30px;
+    padding-left: 17px;
+    padding-top: 10px;
+    display: flex;
+    font-size: 12px;
+    color: #00000099;
+    align-items: center;
+}
+.post-reaction {
+    height: 56px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.post1-profile-details p {
+    font-size: 12px;
+    color: #00000099;
+}
+.like-pic {
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background-image: url("./images/like.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+
+/* LEFT SECTION CSS STARTS  */
+.left-profile-background-image {
+    height: 56.25px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-image: url("./images/1717094828550.jpeg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.left-profile-image-div {
+    width: 225px;
+    height: 51.6px;
+    display: flex;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+    border-bottom: none;
+}
+.left-profile-image {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background-color: grey;
+    margin-bottom: 40px;
+    position: absolute;
+    margin-top: -37px;
+    background-image: url("./images/profileimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+    border-bottom: none;
+    z-index: 1;
+}
+.profile-name {
+    width: 225px;
+    height: 24px;
+    font: bold;
+    text-align: center;
+    font-weight: 600;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+    border-bottom: none;
+}
+.profile-identity {
+    /* width: 201px; */
+    height: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: #00000099;
+    justify-content: center;
+    padding: 0px 12px 16px;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+    border-bottom: none;
+}
+.left-connections {
+    /* width: 201px; */
+    height: 64px;
+    padding: 16px 12px;
+    /* margin-top: 16px; */
+    display: flex;
+    justify-content: space-between;
+    border: thin solid rgb(205, 199, 199);
+}
+.connections p, .no-of-connections p {
+    font-size: 12px;
+    font-weight: 600;
+}
+.left-premium {
+    width: 225px;
+    height: 89px;
+    padding: 22px 12px;
+    font-size: 12px;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+    border-bottom: none;
+}
+
+.saved-items {
+    /* width: 225px; */
+    height: 41px;
+    padding: 12px;
+    font-size: 12px;
+    color: #000000E6;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: thin solid rgb(205, 199, 199);   
+}
+.saved-items i {
+    margin-right: 10px;
+}
+.blank {
+    height: 12px;
+    border: none;
+    background-color: #F4F2EE;
+}
+
+.aware-link {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    height: 141.6px;
+    border: thin solid rgb(205, 199, 199);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.aware-link-left {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+.aware-link-left a {
+    text-decoration: none;
+    color: #0A66C2;
+    font-size: 12px;
+    padding: 6px;
+}
+
+.discover-more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000000BF;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: thin solid rgb(205, 199, 199);
+    border-top: none;
+}
+
+
+/* RIGHT SECTION CSS STARTS  */
+.linkedin-news-container {
+    height: 28px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-top: 12px;
+    color: #000000E6;
+    font-size: 16px;
+    font-weight: 700;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.i-icon {
+    padding-right: 15px;
+}
+
+
+.top-stories {
+    padding: 8px 0px 0px 20px;
+    font-size: 16px;
+    color: #00000099;
+    height: 28px;
+}
+.news {
+    padding: 8px 12px 0px 20px;
+    height: 48px;
+}
+.news span {
+    height: 24px;
+    color: #000000E6;
+    font-weight: 700;
+    font-size: 14px;
+}
+.news p {
+    height: 16px;
+    color: #00000099;
+    font-size: 12px;
+}
+.news-5 {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.news-7 {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+
+.feed-1 {
+    height: 48px;
+    padding-top: 20px;
+    display: flex;
+    padding-left: 10px;
+    padding-bottom: 60px;
+    border-bottom: thin solid rgb(205, 199, 199);
+}
+.feed-1-logo {
+    width: 30px;
+    height: 30px;
+    background-image: url("./images/unilever_logo.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 10px;
+}
+
+.feed-1-details span {
+    color: #000000E6;
+    font-weight: 700;
+    font-size: 14px;
+}
+.feed-1-details p {
+    color: #00000099;
+    font-size: 12px;
+}
+.feed-1-details button {
+    width: 150px;
+    border-radius: 10px;
+    padding: 2px;
+}
+
+.feed-2 {
+    height: 48px;
+    padding-top: 20px;
+    display: flex;
+    padding-left: 10px;
+    padding-bottom: 60px;
+    border-bottom: thin solid rgb(205, 199, 199);
+}
+.feed-2-logo {
+    width: 30px;
+    height: 30px;
+    background-image: url("./images/linkedin.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 10px;
+}
+.feed-3 {
+    height: 48px;
+    padding-top: 20px;
+    display: flex;
+    padding-left: 10px;
+    padding-bottom: 60px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.feed-3-logo {
+    width: 30px;
+    height: 30px;
+    background-image: url("./images/myntra_logo.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 10px;
+}
+
+
+
+
+
